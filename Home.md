@@ -20,6 +20,7 @@
 - 主要开发者：TrifingZW
 - 成员：默茗
 - 成员：Sister Liya
+- 成员：Elysia_Gwen
 
 ## 相关链接
 - [游戏规划](游戏规划)
